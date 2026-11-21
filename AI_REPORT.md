@@ -1,5 +1,19 @@
 # CarterPCs AI Report — QA pass on the committed Featured/data refactor
 
+## Rights notice clarification — 21 November 2026
+
+- Objective: make the boundary between earlier MIT-licensed material and later original contributions easier to identify, without changing existing grants.
+- Verified: Git history identifies `23d714d4d13c91fd3fb833dd5f404e259d7eabc5` as the parent of the notice change `2670569`; its `LICENSE` contains the preserved MIT terms. Updated `LICENSE` and the existing uncommitted `README.md` without replacing prior SEO edits.
+- Not run: legal review or asset-by-asset rights audit. Public GitHub viewing and forking, previous licenses, and third-party rights remain applicable. Commit verdict: No until the combined pending changes are independently reviewed; suggested message `docs: clarify historical licensing boundary`.
+- No commit, push, deployment, or visibility change.
+
+## Codex QA/SEO findings — 21 November 2026
+
+- Objective: improve search descriptions and correct the outdated README for the unofficial fan portfolio. Changed `index.html`, `src/i18n/en.ts`, `fr.ts`, `es.ts`, and `README.md`; no dependencies or visible layout changed.
+- Verified: `npm run typecheck` passed; `npm run test:run -- src/app/App.localization.test.tsx` passed 9/9 (JSDOM emitted non-failing `scrollTo` warnings); `git diff --check` passed with line-ending warnings.
+- Not run: full test suite, lint, build, rendered browser checks, search ranking and indexing checks. Search Console query data was unavailable. Commit verdict: No pending broader verification; suggested message `docs: improve portfolio search descriptions`.
+- Nothing committed, pushed, or deployed. Search discovery and rankings are not guaranteed.
+
 ## Rights notice update — 27 October 2026
 
 - User requested an all-rights-reserved repository notice. Existing LICENSE was MIT, present since initial commit 2157260; prior grants cannot be erased by changing the file.
