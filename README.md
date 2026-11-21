@@ -1,15 +1,16 @@
 # CarterPCs Portfolio Concept
 
-An experimental interactive portfolio and digital experience inspired by CarterPCs and his technology content.
+An independent, fan-made interactive portfolio concept inspired by CarterPCs and his technology content. Explore PC builds, hardware, mobile technology, and selected short-form videos.
 
 > **Disclaimer:** This is an independent, unofficial creative project. It is not affiliated with, endorsed by, or officially associated with CarterPCs.
 
-## Status
+## Explore the project
 
-Project foundation initialized: build tooling, design tokens, motion/accessibility
-foundations, and test setup are in place. No final sections (Hero, navigation,
-etc.) have been built yet — see [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)
-for what's planned.
+- [View the live portfolio](https://carterpcs-portfolio.vercel.app/)
+- Explore the creator overview, selected stories, hardware, and content universe.
+- Available in English, French, and Spanish, with light and dark themes and reduced-motion support.
+
+This is a personal fan concept, not a commissioned project or an official CarterPCs website.
 
 ## Stack
 
@@ -42,6 +43,11 @@ written permission, except where applicable law or other existing terms permit i
 previously MIT-licensed material**, even when it appears in later versions.
 See [LICENSE](LICENSE) and the preserved
 [prior MIT terms](LICENSE-MIT-PRIOR-VERSIONS).
+
+The last snapshot before the current notice is [commit `23d714d`](https://github.com/WalkerTech15/CarterPCs-Creative-Concept/tree/23d714d4d13c91fd3fb833dd5f404e259d7eabc5).
+Later files may combine earlier MIT-licensed material with new original work;
+the date alone does not determine the rights to every part of a file. The
+snapshot does not grant rights to third-party materials.
 
 Third-party dependencies, fonts, media, and CarterPCs' identity remain subject
 to their owners' rights and licenses. Public GitHub viewing and forking rights

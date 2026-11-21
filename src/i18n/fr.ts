@@ -14,7 +14,7 @@ export const fr: Dictionary = {
   meta: {
     title: 'CarterPCs — Concept de portfolio',
     description:
-      'Concept de portfolio interactif non officiel inspiré de CarterPCs.',
+      'Découvrez un portfolio de fan non officiel inspiré de CarterPCs : PC sur mesure, matériel, technologie mobile et vidéos courtes.',
   },
 
   a11y: {

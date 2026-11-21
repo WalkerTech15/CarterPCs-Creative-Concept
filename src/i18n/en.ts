@@ -32,7 +32,7 @@ export const en = {
   meta: {
     title: 'CarterPCs Portfolio Concept',
     description:
-      'Unofficial interactive portfolio concept inspired by CarterPCs.',
+      'Explore an unofficial fan-made CarterPCs portfolio concept featuring PC builds, hardware, mobile tech, and short-form videos.',
   },
 
   /** Accessible names that are never visible on screen. */
